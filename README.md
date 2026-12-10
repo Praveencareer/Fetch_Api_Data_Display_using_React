@@ -1,4 +1,4 @@
-# Task 18: Fetch and Display API Data (React)
+# Fetch and Display API Data (React)
 
 ## 📌 Project Description
 
